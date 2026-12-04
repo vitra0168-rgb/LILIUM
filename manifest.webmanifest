@@ -1,0 +1,4 @@
+{
+  "id":"./", "name":"LILIUM — Setayesh's Konkur Planner", "short_name":"LILIUM", "description":"آکادمی و پلنر کنکور حسابداری ستایش", "lang":"fa", "dir":"rtl", "start_url":"./", "scope":"./", "display":"standalone", "display_override":["fullscreen","standalone"], "background_color":"#FFF8F1", "theme_color":"#5B102B", "categories":["education","productivity"],
+  "icons":[{"src":"assets/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"assets/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
+}
